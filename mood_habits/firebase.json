@@ -1,0 +1,11 @@
+{
+  "hosting": {
+    "public": "build/web",
+    "rewrites": [{ "source": "**", "destination": "/index.html" }]
+  },
+  "emulators": {
+    "auth": { "host": "127.0.0.1", "port": 9099 },
+    "hosting": { "host": "127.0.0.1", "port": 8765 },
+    "ui": { "enabled": false }
+  }
+}
